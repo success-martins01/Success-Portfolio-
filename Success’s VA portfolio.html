@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Success's Virtual Assistant Portfolio</title>
+    <!-- Use the Inter font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Include Tailwind CSS via CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Apply the Inter font family to the entire page */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Custom scrollbar for a smoother look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9; /* slate-100 */
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background-color: #94a3b8; /* slate-400 */
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-slate-800">
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white shadow-lg rounded-b-xl backdrop-blur-sm bg-opacity-80 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="text-xl font-bold text-sky-600 hover:text-sky-800 transition-colors duration-300">Success</a>
+            <div class="flex space-x-6">
+                <a href="#about" class="text-slate-600 hover:text-sky-600 transition-colors duration-300 font-medium">About</a>
+                <a href="#services" class="text-slate-600 hover:text-sky-600 transition-colors duration-300 font-medium">Services</a>
+                <a href="#work" class="text-slate-600 hover:text-sky-600 transition-colors duration-300 font-medium">Work</a>
+                <a href="#testimonials" class="text-slate-600 hover:text-sky-600 transition-colors duration-300 font-medium">Testimonials</a>
+                <a href="#contact" class="text-slate-600 hover:text-sky-600 transition-colors duration-300 font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="relative overflow-hidden pt-20 pb-32 md:pt-40 md:pb-56 bg-cover bg-center" 
+            style="background-image: url('https://placehold.co/1920x1080/E0F2FE/38BDFC?text=Wonu\'s+Virtual+Assistant+Portfolio');">
+        <div class="absolute inset-0 bg-sky-900 bg-opacity-60 backdrop-blur-sm"></div>
+        <div class="container mx-auto px-6 relative z-10 flex flex-col items-center text-center">
+            <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold text-white leading-tight drop-shadow-lg animate-pulse">
+                Success's Virtual Assistant Services
+            </h1>
+            <p class="mt-4 text-lg sm:text-xl md:text-2xl text-sky-200 max-w-2xl drop-shadow-md">
+                Dedicated professional support to help your business thrive.
+            </p>
+        </div>
+    </header>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="bg-slate-100 p-8 md:p-12 rounded-3xl shadow-lg flex flex-col items-center text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-sky-600 mb-6">About Success</h2>
+                
+                <!-- Headshot for the About Me section -->
+                <img src="https://i.postimg.cc/L6p2Np5B/D770850-E-98-CE-4-CD3-992-D-3-C3-D4-D297224.jpg" 
+                     alt="A professional headshot of Wonu" 
+                     class="rounded-full mx-auto w-48 h-48 object-cover mb-8 border-4 border-sky-600 shadow-xl">
+
+                <div class="prose max-w-none text-slate-700">
+                    <h3 class="text-xl md:text-2xl font-semibold text-slate-800 mb-4">Professional Summary</h3>
+                    <p>
+                        I am a highly motivated and detail-oriented professional with a strong foundation in modern administrative and organizational practices. While early in my career, I have honed a comprehensive skill set through a specialized Virtual Assistant training program, where I graduated with a Certificate of Excellence. My training has equipped me to handle a wide range of tasks, from streamlining daily operations to providing seamless support that contributes directly to a business's success. I am passionate about continuous learning, adaptable, and ready to leverage my skills to help a team thrive.
+                    </p>
+                    <h3 class="text-xl md:text-2xl font-semibold text-slate-800 mt-8 mb-4">Career Goals & Passion</h3>
+                    <p>
+                        My ultimate goal is to build a career where I can consistently provide exceptional support and become an indispensable part of a team. I am passionate about taking on tasks that free up key personnel to focus on high-level objectives. My passion lies in creating order from chaos, ensuring every detail is handled with precision, and using my organizational skills to drive efficiency and productivity. I am eager to apply my skills in a dynamic environment where I can grow both personally and professionally.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services & Skills Section -->
+    <section id="services" class="py-16 md:py-24 bg-gray-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-sky-600 mb-12">My Services & Skills</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service/Skill Card 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 border border-slate-200">
+                    <h3 class="text-xl font-bold text-slate-800 mb-3">Administrative Support</h3>
+                    <ul class="list-disc list-inside text-left text-slate-600 space-y-2">
+                        <li>Calendar management</li>
+                        <li>Email correspondence</li>
+                        <li>Document preparation</li>
+                        <li>Data entry</li>
+                    </ul>
+                </div>
+                <!-- Service/Skill Card 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 border border-slate-200">
+                    <h3 class="text-xl font-bold text-slate-800 mb-3">Customer Service</h3>
+                    <ul class="list-disc list-inside text-left text-slate-600 space-y-2">
+                        <li>Responding to inquiries</li>
+                        <li>Handling CRM tools</li>
+                        <li>Live chat support</li>
+                    </ul>
+                </div>
+                <!-- Service/Skill Card 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 border border-slate-200">
+                    <h3 class="text-xl font-bold text-slate-800 mb-3">Project Management</h3>
+                    <ul class="list-disc list-inside text-left text-slate-600 space-y-2">
+                        <li>Task tracking</li>
+                        <li>Workflow management</li>
+                        <li>Meeting coordination</li>
+                    </ul>
+                </div>
+                <!-- Service/Skill Card 4 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 border border-slate-200">
+                    <h3 class="text-xl font-bold text-slate-800 mb-3">Tools & Software Proficiency</h3>
+                    <ul class="list-disc list-inside text-left text-slate-600 space-y-2">
+                        <li>Productivity:Microsoft Office Suite, Google Workspace</li>
+                        <li>Communication:Zoom, Microsoft Teams</li>
+                        <li>Design:Canva</li>
+                    </ul>
+                </div>
+                <!-- Service/Skill Card 5 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 border border-slate-200">
+                    <h3 class="text-xl font-bold text-slate-800 mb-3">Achievements & Certifications</h3>
+                    <div class="flex flex-col items-center">
+                        <img src="https://i.postimg.cc/v89GrBYZ/A77-F61-A1-B29-A-4896-A162-153-F2-A3-EE20-E.jpg" 
+                             alt="Certificate of Excellence" 
+                             class="rounded-xl w-full h-auto object-cover mb-4 border-2 border-slate-200">
+                        <ul class="list-disc list-inside text-left text-slate-600 space-y-2 w-full">
+                            <li>Google Workspace Productivity Certificate</li>
+                            <li>HIITPlc - Virtual Assitant Certificate of excellence</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Service/Skill Card 6 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 border border-slate-200">
+                    <h3 class="text-xl font-bold text-slate-800 mb-3">Sample Work</h3>
+                    <ul class="list-disc list-inside text-left text-slate-600 space-y-2">
+                        <li>Organized and categorized client emails weekly, ensuring 100% response.</li>
+                        <li>Created and maintained Excel databases, improving accuracy by 20%.</li>
+                        <li>Designed few Canva posts and scheduled social media content.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Showcase Section -->
+    <section id="work" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-sky-600 mb-12">My Work</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Favico Academy Project -->
+                <div class="bg-slate-100 p-8 rounded-3xl shadow-lg text-left">
+                    <h3 class="text-2xl font-bold text-slate-800 mb-4">Event Planning for Favico Academy</h3>
+                    <!-- Your calendar screenshot -->
+                    <img src="https://i.postimg.cc/fytFN5Ch/90-C48-EDD-8-C53-45-B4-8996-59-E1-FDF7-E940.png" 
+                         alt="Favico Academy event schedule screenshot" 
+                         class="rounded-xl mb-6 shadow-md w-full h-auto object-cover">
+                    <p class="text-slate-700 mb-4">
+                        As a time and events manager for Favico Academy, I was responsible for the end-to-end coordination of key administrative and academic events. This included:
+                    </p>
+                    <ul class="list-disc list-inside text-slate-600 space-y-2">
+                        <li>Meeting Coordination:Scheduled and managed the school's PTA meeting and a staff briefing, ensuring all stakeholders were informed and prepared.</li>
+                        <li>Event Preparation:Organized a critical Q&A session with students to address questions and concerns regarding the upcoming graduation.</li>
+                        <li>Calendar Management:Maintained a precise and up-to-date digital calendar, ensuring seamless communication and preventing scheduling conflicts.</li>
+                    </ul>
+                </div>
+                
+                <!-- Email Marketing & Productivity Project -->
+                <div class="bg-slate-100 p-8 rounded-3xl shadow-lg text-left">
+                    <h3 class="text-2xl font-bold text-slate-800 mb-4">Email Marketing & Productivity Project</h3>
+                    <!-- Your email mockup screenshot -->
+                    <img src="https://i.postimg.cc/XJvm2nyq/9-CD9-F126-F8-CC-4-C7-D-96-C1-991-D8-E6504-B1.png" 
+                         alt="Email marketing and response screenshot" 
+                         class="rounded-xl mb-6 shadow-md w-full h-auto object-cover">
+                    <p class="text-slate-700 mb-4">
+                        Using my training in Google Workspace and HIITPlc, I designed and executed a small-scale email marketing campaign for a client, focusing on efficiency and engagement. Key tasks included:
+                    </p>
+                    <ul class="list-disc list-inside text-slate-600 space-y-2">
+                        <li>Campaign Development:Created a professional email template and managed a contact list.</li>
+                        <li>Response Management:Developed a set of pre-written, personalized email responses to handle common customer inquiries, ensuring prompt and consistent communication.</li>
+                        <li>Task Automation:Utilized Google Workspace to automate routine tasks, such as calendar invites and document sharing, improving overall workflow by 20%.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-16 md:py-24 bg-gray-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-sky-600 mb-12">Client Testimonials</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Testimonial Screenshot 1 -->
+                <div class="bg-slate-100 p-8 rounded-3xl shadow-lg flex justify-center items-center">
+                    <img src="https://i.postimg.cc/9MNSKsGp/8692-B832-4-EA7-4035-B6-A2-27-E39-A66-AB37.jpg" 
+                         alt="Client testimonial screenshot 1" 
+                         class="rounded-xl w-full h-auto object-cover shadow-md">
+                
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 md:py-24 bg-sky-600 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Let's Connect</h2>
+            <p class="text-lg mb-8 max-w-xl mx-auto">
+                Ready to work together? Send me a message, and I'll get back to you as soon as possible.
+            </p>
+            <form action="#" method="POST" class="max-w-xl mx-auto space-y-6">
+                <div>
+                    <input type="text" name="name" placeholder="Success" required
+                           class="w-full p-4 rounded-xl bg-white bg-opacity-20 text-white placeholder-slate-200 focus:outline-none focus:ring-2 focus:ring-white transition-all duration-300">
+                </div>
+                <div>
+                    <input type="email" name="email" placeholder="successmartinsleye@gmail.com" required
+                           class="w-full p-4 rounded-xl bg-white bg-opacity-20 text-white placeholder-slate-200 focus:outline-none focus:ring-2 focus:ring-white transition-all duration-300">
+                </div>
+                <div>
+                    <textarea name="message" rows="5" placeholder="Your Message" required
+                              class="w-full p-4 rounded-xl bg-white bg-opacity-20 text-white placeholder-slate-200 focus:outline-none focus:ring-2 focus:ring-white transition-all duration-300"></textarea>
+                </div>
+                <div>
+                    <button type="submit"
+                            class="w-full sm:w-auto px-8 py-4 bg-white text-sky-600 font-semibold rounded-xl shadow-lg hover:bg-slate-100 transition-colors duration-300 transform hover:scale-105">
+                        Send Message
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 text-slate-300 py-6 text-center">
+        <div class="container mx-auto px-6">
+            <p>&copy; 2025 Success. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
